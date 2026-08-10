@@ -8,9 +8,9 @@ import lombok.Data;
 @Data
 public abstract class DocumentBase {
   @Id
-  private final ObjectId id = new ObjectId();
+  private ObjectId id;
   @CreatedDate
-  private final Instant createdAt = Instant.now();
+  private Instant createdAt = Instant.now();
   @LastModifiedDate
   private Instant updatedAt = Instant.now();
 }
