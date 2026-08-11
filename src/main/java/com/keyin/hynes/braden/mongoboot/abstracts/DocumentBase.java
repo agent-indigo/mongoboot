@@ -10,7 +10,7 @@ public abstract class DocumentBase {
   @Id
   private ObjectId id;
   @CreatedDate
-  private Instant createdAt = Instant.now();
+  private final Instant createdAt = Instant.now();
   @LastModifiedDate
   private Instant updatedAt = Instant.now();
 }
