@@ -1,12 +1,12 @@
 package com.keyin.hynes.braden.mongoboot.interfaces;
 import java.util.List;
-public interface RestCrud<E, I> {
-  List<E> getAll();
-  E getOne(final I id);
-  E add(final E post);
-  E edit(
-    final I id,
-    final E changes
+public interface RestCrud<Entity, Id> {
+  List<Entity> getAll();
+  Entity getOne(final Id id);
+  Entity add(final Entity entity);
+  Entity edit(
+    final Id id,
+    final Entity changes
   );
-  void delete(final I id);
+  void delete(final Id id);
 }
