@@ -7,16 +7,12 @@ import com.keyin.hynes.braden.mongoboot.fields.PropertyContact;
 import com.keyin.hynes.braden.mongoboot.fields.PropertyLocation;
 import com.keyin.hynes.braden.mongoboot.fields.PropertyRates;
 import com.mongodb.lang.NonNull;
-import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
-import lombok.NoArgsConstructor;
 import lombok.ToString;
-@AllArgsConstructor
 @Data
 @Document(collection = "properties")
 @EqualsAndHashCode(callSuper = true)
-@NoArgsConstructor
 @ToString(callSuper = true)
 public final class Property extends DocumentBase {
   @NonNull
