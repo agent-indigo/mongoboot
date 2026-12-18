@@ -17,7 +17,7 @@ import com.keyin.hynes.braden.mongoboot.interfaces.repositories.PropertyReposito
 @CrossOrigin
 @RequestMapping("/properties")
 @RestController
-public final class PropertyRestController implements RestCrud<Property, ObjectId> {
+public final class PropertyRestController implements RestCrud<Property> {
   private final PropertyRepository propertyRepository;
   private Property target;
   public PropertyRestController(@Autowired final PropertyRepository propertyRepository) {
